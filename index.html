@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW O'zbekiston | Rasmiy Avtomobillar Katalogi</title>
+    <!-- Font Awesome ikonkalari uchun -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- NAVBAR QISMI -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/BMW.svg" alt="BMW Logo">
+                <span>BMW <b>MOTORS</b></span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Bosh sahifa</a></li>
+                    <li><a href="#models" class="nav-link">Modellar</a></li>
+                    <li><a href="#about" class="nav-link">Texnologiya va Ma'lumot</a></li>
+                    <li><a href="#contact" class="nav-link">Aloqa</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#models" class="btn-nav">Test-drayv</a>
+                <div class="hamburger" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- AVTOMATIK KARUSEL (HERO SECTION) -->
+    <section id="home" class="hero-carousel">
+        <div class="slides-container" id="slides-container">
+            <!-- Slaydlar JavaScript orqali dinamik yuklanadi (9 ta avtomobil) -->
+        </div>
+
+        <!-- Karusel boshqaruv tugmalari -->
+        <button class="carousel-btn prev-btn" id="prev-btn"><i class="fas fa-chevron-left"></i></button>
+        <button class="carousel-btn next-btn" id="next-btn"><i class="fas fa-chevron-right"></i></button>
+
+        <!-- Pastki indikator nuqtalar -->
+        <div class="carousel-dots" id="carousel-dots"></div>
+    </section>
+
+    <!-- AVTOMOBIL MODELLARI KATALOGI -->
+    <section id="models" class="models-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">PREMIUM TANLOV</span>
+                <h2>BMW Avtomobil Modellari</h2>
+                <p>O'zingizga mos keluvchi quvvat, hashamat va tezlikni tanlang</p>
+            </div>
+
+            <!-- Filtr tugmalari -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Barchasi</button>
+                <button class="filter-btn" data-filter="sedan">Sedan & Coupe</button>
+                <button class="filter-btn" data-filter="suv">Krossover (X-Series)</button>
+                <button class="filter-btn" data-filter="electric">Elektromobil (i-Series)</button>
+            </div>
+
+            <!-- Kartochkalar ro'yxati -->
+            <div class="models-grid" id="models-grid">
+                <!-- Kartochkalar JS orqali yaratiladi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- AVTOMOBIL TEXNOLOGIYALARI VA MA'LUMOTLAR -->
+    <section id="about" class="info-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">INNOVATSIYA VA QUVVAT</span>
+                <h2>Nima Uchun Aynan BMW?</h2>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-icon"><i class="fas fa-tachometer-alt"></i></div>
+                    <h3>M TwinPower Turbo</h3>
+                    <p>BMW M dvigatellari poyga treklari uchun yaratilgan texnologiyalarni kundalik haydovchilikka olib kiradi. Yuqori aylanish momenti va tezkor javob reaksiyasi.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon"><i class="fas fa-car-battery"></i></div>
+                    <h3>BMW eDrive Texnologiyasi</h3>
+                    <p>Beshinchi avlod elektr dvigatellari bir quvvatlanishda 600 kmgacha masofa bosib o'tish va 30 daqiqada 80% gacha tezkor quvvatlanish imkonini beradi.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon"><i class="fas fa-microchip"></i></div>
+                    <h3>BMW iDrive 8.5 Tizimi</h3>
+                    <p>Egri chiziqli ulkan displey, sun'iy intellektga asoslangan ovozli boshqaruv va haydovchiga yordam beruvchi avtopilot tizimlari to'plami.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>xDrive To'liq Tortish</h3>
+                    <p>Har qanday ob-havo va yo'l sharoitida to'rtta g'ildirakka quvvatni millisekundlar ichida aqlli taqsimlovchi intellektual tizim.</p>
+                </div>
+            </div>
+
+            <!-- Texnik ko'rsatkichlar banneri -->
+            <div class="specs-banner">
+                <div class="spec-item">
+                    <h4>2.8 sek</h4>
+                    <span>0-100 km/soat tezlanish (M5 CS)</span>
+                </div>
+                <div class="spec-item">
+                    <h4>653 ot kuchi</h4>
+                    <span>Maksimal gibrid quvvat (BMW XM)</span>
+                </div>
+                <div class="spec-item">
+                    <h4>100%</h4>
+                    <span>Nemis sifati va kafolati</span>
+                </div>
+                <div class="spec-item">
+                    <h4>3 yil</h4>
+                    <span>Rasmiy servis kafolati</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER (PASTKI QISM) -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo footer-logo">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/BMW.svg" alt="BMW Logo">
+                    <span>BMW <b>MOTORS</b></span>
+                </a>
+                <p>Haydashdan zavqlanish san'ati. Eng so'nggi BMW modellari, rasmiy kafolat va texnik xizmat ko'rsatish markazi.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Tezkor Havolalar</h4>
+                <ul>
+                    <li><a href="#home">Bosh sahifa</a></li>
+                    <li><a href="#models">Barcha modellar</a></li>
+                    <li><a href="#about">Texnologiyalar</a></li>
+                    <li><a href="#models">Kredit va Lizing</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Aloqa Markazi</h4>
+                <ul class="contact-info">
+                    <li><i class="fas fa-map-marker-alt"></i> Toshkent sh., Amir Temur shoh ko'chasi, 108</li>
+                    <li><i class="fas fa-phone"></i> +998 71 200-00-00</li>
+                    <li><i class="fas fa-envelope"></i> info@bmw-motors.uz</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 BMW Motors Uzbekistan. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <!-- SOTIB OLISH MODAL OYNASI -->
+    <div class="modal" id="buy-modal">
+        <div class="modal-content">
+            <span class="close-modal" id="close-modal">&times;</span>
+            <div class="modal-header">
+                <h3>Avtomobil Buyurtma Qilish</h3>
+                <p id="modal-car-title">BMW M4 Competition</p>
+            </div>
+            <div class="modal-body">
+                <div class="modal-car-summary">
+                    <img id="modal-car-img" src="" alt="Car">
+                    <div>
+                        <p><strong>Narxi:</strong> <span id="modal-car-price" class="highlight-price"></span></p>
+                        <p><strong>Dvigatel:</strong> <span id="modal-car-engine"></span></p>
+                    </div>
+                </div>
+                <form id="order-form">
+                    <div class="form-group">
+                        <label>Ismingiz va Familiyangiz</label>
+                        <input type="text" id="customer-name" required placeholder="Masalan: Sardor Rahimov">
+                    </div>
+                    <div class="form-group">
+                        <label>Telefon raqamingiz</label>
+                        <input type="tel" id="customer-phone" required placeholder="+998 90 123 45 67">
+                    </div>
+                    <div class="form-group">
+                        <label>To'lov turi</label>
+                        <select id="payment-type">
+                            <option value="Naqd / Pul o'tkazish">To'liq to'lov (100%)</option>
+                            <option value="Avtokredit">Avtokredit (30% boshlang'ich to'lov)</option>
+                            <option value="Lizing">Lizing (Yuridik shaxslar uchun)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-submit">Buyurtmani Tasdiqlash</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+</html>
